@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local virtualenvs / env files
+.venv/
+venv/
+.env
+
+# Task guide PDFs (kept local only)
+project-*-guide.pdf
