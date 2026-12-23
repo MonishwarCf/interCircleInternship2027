@@ -20,3 +20,6 @@ streamlit run app.py
 - **Branch:** `main`
 - **Main file path:** `task5/app.py`
 - **Live URL:** https://interncircletask5.streamlit.app/
+
+## Prediction Screenshot
+![Prediction screenshot](Screenshot%202026-12-23%20194808.png)
