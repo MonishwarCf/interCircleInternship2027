@@ -1,6 +1,8 @@
 # Task 5 — Titanic Survival Predictor (Streamlit App)
 
-InternCircle Project 05. Wraps the Decision Tree model from Task 4 into a small interactive Streamlit app with sliders and live probability output.
+InternCircle Project 05. Wraps the Decision Tree model from Task 4 (trained on the Seaborn `titanic` dataset) into an interactive Streamlit app with sliders and live survival probability output.
+
+**Live App:** https://interncircletask5.streamlit.app/
 
 ## Files
 - [app.py](app.py) — Streamlit app (`@st.cache_resource`, input checks, friendly error messages)
@@ -13,8 +15,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
-1. Push this `task5/` folder to a public GitHub repo.
-2. Open [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app**, pick the repo, branch, and `app.py`, then hit **Deploy**.
-4. Open the live link (check it on your phone too) and grab a screenshot of a prediction for submission.
+## Deployment (Streamlit Community Cloud)
+- **Repository:** `MonishwarCf/interCircleInternship2027`
+- **Branch:** `main`
+- **Main file path:** `task5/app.py`
+- **Live URL:** https://interncircletask5.streamlit.app/
